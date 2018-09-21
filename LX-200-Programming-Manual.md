@@ -41,11 +41,14 @@ t1.endSouth()#Ends southern slew
 
 
 
-# All commands can be found here:
+# Command List:
 https://www.meade.com/support/LX200CommandSet.pdf
+Note that not all commands are available for all Meade models.
+
 
 # PySerial Resources:
 https://pythonhosted.org/pyserial/
 https://github.com/pyserial/pyserial
 
-For examples you can check the repo.  I wrote the code a while ago but not much has changed.  If any questions are had feel free to reach out to me at emp9173@rit.edu
+#Further Reading
+For examples you can check this repo.  I wrote the code a while ago but not much has changed.  If any questions are had feel free to reach out to me at emp9173@rit.edu
