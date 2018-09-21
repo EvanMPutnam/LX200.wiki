@@ -4,7 +4,7 @@ Programming a Meade LX-200 ACF is not terribly difficult.
 All commands are sent to the telescope device via serial.  There are usb to rs232 connectors to interface with the telescope.   Amber will know what they are.
 
 The best way to interface with the device is to use Python and the PySerial library.  Below is an example of a simple
-telescope class that sets up a a serial connection with the telescope.  Makes sure your serial port device is correct.  Some operating systems deny access by default.
+telescope class that sets up a a serial connection with the telescope.  Make sure your serial port device is correct.  Some operating systems deny access by default.
 
 ~~~~
 import serial
