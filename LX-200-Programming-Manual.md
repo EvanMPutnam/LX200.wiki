@@ -6,36 +6,36 @@ The best way to interface with the device is to use Python and the PySerial libr
 telescope class that sets up a a serial connection with the telescope.  Makes sure your serial port device is correct.  Some operating systems deny access by default.
 
 
-`import serial`
+import serial
 
-`class Telescope:`
-    `def __init__(self, timeOut, serialPort, baud = 9600):`
+class Telescope:
+    def __init__(self, timeOut, serialPort, baud = 9600):
 
-        `self.ser = serial.Serial(`
-            `port = serialPort,`
-            `baudrate = baud,`
-            `parity = serial.PARITY_NONE,`
-            `bytesize = serial.EIGHTBITS,`
-            `stopbits = serial.STOPBITS_ONE,`
-            `timeout = timeOut`
-        `)`
+        self.ser = serial.Serial(
+            port = serialPort,
+            baudrate = baud,
+            parity = serial.PARITY_NONE,
+            bytesize = serial.EIGHTBITS,
+            stopbits = serial.STOPBITS_ONE,
+            timeout = timeOut
+        )
 
-    `def startSouth(self):`
-        `commandValStartSlew = ":Ms#"`
-        `commandValStartSlew = str.encode(commandValStartSlew)`
-        `self.ser.write(commandValStartSlew)`
+    def startSouth(self):
+        commandValStartSlew = ":Ms#"
+        commandValStartSlew = str.encode(commandValStartSlew)
+        self.ser.write(commandValStartSlew)
 
-    `def endSouth(self):`
+    def endSouth(self):
 
-        `commandValStopSlew = ":Qs#"#This is a command example`
-        `commandValStopSlew = str.encode(commandValStopSlew)`
-        `self.ser.write(commandValStopSlew)`
+        commandValStopSlew = ":Qs#"#This is a command example
+        commandValStopSlew = str.encode(commandValStopSlew)
+        self.ser.write(commandValStopSlew)
 
 
-`t1 = Telescope(10, '/dev/ttyUSB0')`
-`t1.startSouth()#Starts southern slew`
-`#Put some delay here.`
-`t1.endSouth()#Ends southern slew`
+t1 = Telescope(10, '/dev/ttyUSB0')
+t1.startSouth()#Starts southern slew
+#Put some delay here.
+t1.endSouth()#Ends southern slew
 
 
 
