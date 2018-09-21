@@ -1,3 +1,4 @@
+# General Use:
 Programming a Meade LX-200 ACF is not terribly difficult.  
 
 All commands are sent to the telescope device via serial.  There are usb to rs232 connectors to interface with the telescope.   Amber will know what they are.
@@ -40,7 +41,11 @@ t1.endSouth()#Ends southern slew
 
 
 
-All commands can be found here:
+# All commands can be found here:
 https://www.meade.com/support/LX200CommandSet.pdf
+
+# PySerial Resources:
+https://pythonhosted.org/pyserial/
+https://github.com/pyserial/pyserial
 
 For examples you can check the repo.  I wrote the code a while ago but not much has changed.  If any questions are had feel free to reach out to me at emp9173@rit.edu
